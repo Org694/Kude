@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kuda Clone - The Money App for Africans</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Mulish:wght@400;700;900&display=swap');
+        body { font-family: 'Mulish', sans-serif; background-color: #fff; }
+        .kuda-purple { color: #40196d; }
+        .bg-kuda-purple { background-color: #40196d; }
+        .bg-kuda-light { background-color: #eff1f6; }
+    </style>
+</head>
+<body>
+
+    <nav class="flex items-center justify-between px-8 py-5 shadow-sm sticky top-0 bg-white z-50">
+        <div class="flex items-center space-x-10">
+            <h1 class="text-2xl font-black kuda-purple">kuda.</h1>
+            <div class="hidden md:flex space-x-6 font-bold text-sm kuda-purple">
+                <a href="#">Personal</a>
+                <a href="#">Business</a>
+                <a href="#">Company</a>
+                <a href="#">Help</a>
+            </div>
+        </div>
+        <div class="flex items-center space-x-6">
+            <button class="font-bold text-sm kuda-purple">Sign In</button>
+            <button class="bg-kuda-purple text-white px-6 py-3 rounded-lg font-bold text-sm">Join Kuda</button>
+        </div>
+    </nav>
+
+    <section class="max-w-6xl mx-auto px-8 py-20 flex flex-col md:flex-row items-center">
+        <div class="md:w-1/2 space-y-6 text-center md:text-left">
+            <h2 class="text-5xl md:text-6xl font-black kuda-purple leading-tight">
+                The money app for Africans.
+            </h2>
+            <p class="text-lg font-semibold text-gray-600">
+                Make free transfers, enjoy programmable savings, and get a digital card in minutes.
+            </p>
+            <div class="flex justify-center md:justify-start space-x-4">
+                <div class="bg-black text-white px-4 py-2 rounded flex items-center space-x-2 cursor-pointer">
+                    <span class="text-xs">Download on the <br><strong class="text-base">App Store</strong></span>
+                </div>
+                <div class="bg-black text-white px-4 py-2 rounded flex items-center space-x-2 cursor-pointer">
+                    <span class="text-xs">Get it on <br><strong class="text-base">Google Play</strong></span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="md:w-1/2 mt-12 md:mt-0 flex justify-center">
+            <div class="w-64 h-[500px] bg-kuda-light border-8 border-gray-800 rounded-[3rem] shadow-2xl relative overflow-hidden">
+                <div class="absolute top-0 w-full h-6 bg-gray-800"></div>
+                <div class="p-6 mt-10">
+                    <div class="w-full h-32 bg-kuda-purple rounded-xl mb-4 p-4">
+                        <p class="text-white text-xs opacity-70">Account Balance</p>
+                        <p class="text-white font-bold text-xl">₦250,000.00</p>
+                    </div>
+                    <div class="space-y-3">
+                        <div class="h-4 w-3/4 bg-gray-300 rounded"></div>
+                        <div class="h-4 w-full bg-gray-200 rounded"></div>
+                        <div class="h-4 w-1/2 bg-gray-200 rounded"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-kuda-light py-20">
+        <div class="max-w-6xl mx-auto px-8 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-white p-8 rounded-xl shadow-sm">
+                <div class="w-12 h-12 bg-purple-100 rounded-full mb-4"></div>
+                <h3 class="font-bold text-xl kuda-purple mb-2">Free Transfers</h3>
+                <p class="text-gray-500">Send money to any bank in Nigeria up to 25 times a month for free.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-sm">
+                <div class="w-12 h-12 bg-purple-100 rounded-full mb-4"></div>
+                <h3 class="font-bold text-xl kuda-purple mb-2">Smart Savings</h3>
+                <p class="text-gray-500">Save automatically every time you spend and earn up to 15% interest.</p>
+            </div>
+            <div class="bg-white p-8 rounded-xl shadow-sm">
+                <div class="w-12 h-12 bg-purple-100 rounded-full mb-4"></div>
+                <h3 class="font-bold text-xl kuda-purple mb-2">Secure Cards</h3>
+                <p class="text-gray-500">Get a physical or virtual Visa card and control it from your phone.</p>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
